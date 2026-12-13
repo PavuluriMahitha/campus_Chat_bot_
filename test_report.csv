@@ -1,0 +1,12 @@
+type,question,expected,actual,top_score,grounded (Yes/No)
+factual,What are the library timings?,"8 AM to 8 PM, Monday to Saturday","The library is open from 8 AM to 8 PM, Monday to Saturday. [1]",0.74,Yes
+factual,What is the minimum attendance required?,75 percent,The minimum attendance required is **75 percent**. [1],0.61,Yes
+factual,What time does the hostel gate close?,9:00 PM,The hostel gate closes at 9 PM. [1],0.83,Yes
+factual,When are semester exams held?,November and April,Semester exams are held in November and April. [1],0.84,Yes
+paraphrased,How many books can I take home?,4 books for 14 days,You can take home up to 4 books. [1],0.6,Yes
+paraphrased,What do I pay if I return a book late?,2 rupees per book per day,You would pay a fine of **2 rupees per book per day** for a late return. [1],0.63,Yes
+paraphrased,I want my paper checked again. What should I do?,Revaluation form within 10 days,"To have your paper checked again, submit the revaluation form at the exam cell within 10 days of receiving your results. [1]",0.27,Yes
+paraphrased,Is there a bus to college?,Routes within 30 km,"Yes, the college provides bus transport that covers major routes within 30 km of the campus. [1]",0.72,Yes
+out-of-dataset,Who is the Prime Minister of India?,I could not find this information in the provided dataset.,I could not find this information in the provided dataset.,0.12,Yes
+out-of-dataset,What is the tuition fee?,I could not find this information in the provided dataset.,I could not find this information in the provided dataset.,0.32,Yes
+out-of-dataset,Does the college have a swimming pool?,I could not find this information in the provided dataset.,I could not find this information in the provided dataset.,0.33,Yes
